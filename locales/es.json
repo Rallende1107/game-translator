@@ -1,0 +1,51 @@
+{
+  "app.title": "Game Translator",
+
+  "btn.translate": "TRADUCIR",
+  "btn.cancel": "CANCELAR",
+  "btn.select_game": "Seleccionar Juego",
+  "btn.clear_cache": "Limpiar caché",
+  "btn.cache_stats": "Ver estadísticas",
+  "btn.add": "Agregar",
+  "btn.save": "Guardar",
+
+  "label.source_lang": "Idioma Origen:",
+  "label.target_lang": "Traducción:",
+  "label.translator": "Traductor:",
+  "label.single_file": "Un solo archivo de diálogos  (dialogue.rpy)",
+  "label.extract_rpa": "Descomprimir RPA completo",
+  "label.no_game": "Ningún juego seleccionado...",
+  "label.console": "CONSOLA",
+  "label.clear": "Limpiar",
+  "label.ui_language": "Idioma de la interfaz:",
+
+  "tab.renpy": "REN'PY",
+  "tab.rpgm": "RPGM",
+  "tab.unity": "UNITY",
+  "tab.html": "HTML",
+  "tab.config": "CONFIGURACIÓN",
+  "tab.log": "LOG",
+
+  "tab.renpy.translation": "Traducción",
+  "tab.renpy.tools": "Herramientas",
+  "tab.renpy.saves": "Saves",
+
+  "section.api_keys": "API KEYS",
+  "section.glossary": "GLOSARIO GLOBAL",
+  "section.translation_settings": "CONFIGURACIÓN DE TRADUCCIÓN",
+  "section.cache": "CACHÉ DE TRADUCCIONES",
+
+  "stage.reading": "Etapa 1/4 — Leyendo archivos...",
+  "stage.reading_done": "Etapa 1/4 — Lectura completa.",
+  "stage.generating": "Etapa 2/4 — Generando textos...",
+  "stage.generating_done": "Etapa 2/4 — Textos generados.",
+  "stage.translating": "Etapa 3/4 — Traduciendo {done}/{total}...",
+  "stage.translating_done": "Etapa 3/4 — Traducción completa.",
+  "stage.applying": "Etapa 4/4 — Aplicando traducción...",
+  "stage.done": "¡Completado!",
+  "stage.cancelled": "Cancelado — {done}/{total} guardados.",
+
+  "status.ready": "Listo.",
+  "status.starting": "Iniciando...",
+  "status.cancelling": "Cancelando tras el lote actual..."
+}
